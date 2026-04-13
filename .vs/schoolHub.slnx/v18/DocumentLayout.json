@@ -1,0 +1,193 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\RELOAD\\Desktop\\schoolHub\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FF99DAE9-D902-7A7D-EEBF-4ED3DE013A48}|schoolHub\\schoolHub.csproj|c:\\users\\reload\\desktop\\schoolhub\\schoolhub\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FF99DAE9-D902-7A7D-EEBF-4ED3DE013A48}|schoolHub\\schoolHub.csproj|solutionrelative:schoolhub\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF99DAE9-D902-7A7D-EEBF-4ED3DE013A48}|schoolHub\\schoolHub.csproj|c:\\users\\reload\\desktop\\schoolhub\\schoolhub\\pages\\projects.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FF99DAE9-D902-7A7D-EEBF-4ED3DE013A48}|schoolHub\\schoolHub.csproj|solutionrelative:schoolhub\\pages\\projects.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF99DAE9-D902-7A7D-EEBF-4ED3DE013A48}|schoolHub\\schoolHub.csproj|c:\\users\\reload\\desktop\\schoolhub\\schoolhub\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FF99DAE9-D902-7A7D-EEBF-4ED3DE013A48}|schoolHub\\schoolHub.csproj|solutionrelative:schoolhub\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF99DAE9-D902-7A7D-EEBF-4ED3DE013A48}|schoolHub\\schoolHub.csproj|c:\\users\\reload\\desktop\\schoolhub\\schoolhub\\pages\\projects.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF99DAE9-D902-7A7D-EEBF-4ED3DE013A48}|schoolHub\\schoolHub.csproj|solutionrelative:schoolhub\\pages\\projects.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF99DAE9-D902-7A7D-EEBF-4ED3DE013A48}|schoolHub\\schoolHub.csproj|c:\\users\\reload\\desktop\\schoolhub\\schoolhub\\pages\\privacy.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF99DAE9-D902-7A7D-EEBF-4ED3DE013A48}|schoolHub\\schoolHub.csproj|solutionrelative:schoolhub\\pages\\privacy.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF99DAE9-D902-7A7D-EEBF-4ED3DE013A48}|schoolHub\\schoolHub.csproj|c:\\users\\reload\\desktop\\schoolhub\\schoolhub\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF99DAE9-D902-7A7D-EEBF-4ED3DE013A48}|schoolHub\\schoolHub.csproj|solutionrelative:schoolhub\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF99DAE9-D902-7A7D-EEBF-4ED3DE013A48}|schoolHub\\schoolHub.csproj|c:\\users\\reload\\desktop\\schoolhub\\schoolhub\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF99DAE9-D902-7A7D-EEBF-4ED3DE013A48}|schoolHub\\schoolHub.csproj|solutionrelative:schoolhub\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF99DAE9-D902-7A7D-EEBF-4ED3DE013A48}|schoolHub\\schoolHub.csproj|c:\\users\\reload\\desktop\\schoolhub\\schoolhub\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF99DAE9-D902-7A7D-EEBF-4ED3DE013A48}|schoolHub\\schoolHub.csproj|solutionrelative:schoolhub\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF99DAE9-D902-7A7D-EEBF-4ED3DE013A48}|schoolHub\\schoolHub.csproj|c:\\users\\reload\\desktop\\schoolhub\\schoolhub\\models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF99DAE9-D902-7A7D-EEBF-4ED3DE013A48}|schoolHub\\schoolHub.csproj|solutionrelative:schoolhub\\models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF99DAE9-D902-7A7D-EEBF-4ED3DE013A48}|schoolHub\\schoolHub.csproj|c:\\users\\reload\\desktop\\schoolhub\\schoolhub\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF99DAE9-D902-7A7D-EEBF-4ED3DE013A48}|schoolHub\\schoolHub.csproj|solutionrelative:schoolhub\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Privacy.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\RELOAD\\Desktop\\schoolHub\\schoolHub\\Pages\\Privacy.cshtml.cs",
+              "RelativeDocumentMoniker": "schoolHub\\Pages\\Privacy.cshtml.cs",
+              "ToolTip": "C:\\Users\\RELOAD\\Desktop\\schoolHub\\schoolHub\\Pages\\Privacy.cshtml.cs",
+              "RelativeToolTip": "schoolHub\\Pages\\Privacy.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:10:06.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Projects.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\RELOAD\\Desktop\\schoolHub\\schoolHub\\Pages\\Projects.cshtml.cs",
+              "RelativeDocumentMoniker": "schoolHub\\Pages\\Projects.cshtml.cs",
+              "ToolTip": "C:\\Users\\RELOAD\\Desktop\\schoolHub\\schoolHub\\Pages\\Projects.cshtml.cs",
+              "RelativeToolTip": "schoolHub\\Pages\\Projects.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T15:42:35.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Projects.cshtml",
+              "DocumentMoniker": "C:\\Users\\RELOAD\\Desktop\\schoolHub\\schoolHub\\Pages\\Projects.cshtml",
+              "RelativeDocumentMoniker": "schoolHub\\Pages\\Projects.cshtml",
+              "ToolTip": "C:\\Users\\RELOAD\\Desktop\\schoolHub\\schoolHub\\Pages\\Projects.cshtml",
+              "RelativeToolTip": "schoolHub\\Pages\\Projects.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAADIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-13T15:42:18.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Project.cs",
+              "DocumentMoniker": "C:\\Users\\RELOAD\\Desktop\\schoolHub\\schoolHub\\Models\\Project.cs",
+              "RelativeDocumentMoniker": "schoolHub\\Models\\Project.cs",
+              "ToolTip": "C:\\Users\\RELOAD\\Desktop\\schoolHub\\schoolHub\\Models\\Project.cs",
+              "RelativeToolTip": "schoolHub\\Models\\Project.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T15:29:16.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\RELOAD\\Desktop\\schoolHub\\schoolHub\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "schoolHub\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\RELOAD\\Desktop\\schoolHub\\schoolHub\\Pages\\Index.cshtml",
+              "RelativeToolTip": "schoolHub\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T14:02:28.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\RELOAD\\Desktop\\schoolHub\\schoolHub\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "schoolHub\\Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\RELOAD\\Desktop\\schoolHub\\schoolHub\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "schoolHub\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAGkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T14:12:25.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\RELOAD\\Desktop\\schoolHub\\schoolHub\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "schoolHub\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\RELOAD\\Desktop\\schoolHub\\schoolHub\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "schoolHub\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACUAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T14:03:29.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\RELOAD\\Desktop\\schoolHub\\schoolHub\\Program.cs",
+              "RelativeDocumentMoniker": "schoolHub\\Program.cs",
+              "ToolTip": "C:\\Users\\RELOAD\\Desktop\\schoolHub\\schoolHub\\Program.cs",
+              "RelativeToolTip": "schoolHub\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T13:48:48.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\RELOAD\\Desktop\\schoolHub\\schoolHub\\data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "schoolHub\\data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\RELOAD\\Desktop\\schoolHub\\schoolHub\\data\\AppDbContext.cs",
+              "RelativeToolTip": "schoolHub\\data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T13:45:43.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\RELOAD\\Desktop\\schoolHub\\schoolHub\\Models\\User.cs",
+              "RelativeDocumentMoniker": "schoolHub\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\RELOAD\\Desktop\\schoolHub\\schoolHub\\Models\\User.cs",
+              "RelativeToolTip": "schoolHub\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T13:42:31.021Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
